@@ -1,0 +1,235 @@
+.cards_wrapper{
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 70vh;
+    width: 100%;
+    padding: 2rem 0.4rem;
+    overflow: hidden;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+}
+
+.cards_section{
+    display: flex;
+    height: 90%;
+    width: 100%;
+    gap: 2rem;
+}
+
+.card{
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    width: 20vw;
+    border-radius: 15px;
+    overflow: hidden;
+    flex: 0 0 auto;
+    transition: all 0.3 ease;
+}
+
+.card:hover{
+    transform: scale(1.1);
+}
+
+.search_container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 20vh;
+    width: 100%;
+    margin-top: 2rem;
+    background-color: orange;
+}
+
+
+.searchbox{
+    height: 7vh;
+    width: 31vw;
+    font-size: 17px;
+    outline: none;
+    border: none;
+    color: black;
+    border-radius: 25px;
+    padding: 1.5rem;
+}
+
+.searchbox::placeholder{
+    color: black;
+}
+
+
+.result_div{
+    margin: auto;
+    padding-bottom: 7rem;
+    font-size: 26px;
+}
+.prodimage_div{
+    height: 50%;
+    width: 100%;
+    background-color: orange;
+}
+
+.prodimage_div img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+
+
+.prodinfo_div{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: 50%;
+    width: 100%;
+}
+
+
+.prodinfo_div .btn{
+    display: flex;
+    align-items: center;
+    height: 20%;
+    width: 100%;
+    background-color: whitesmoke;
+}
+
+.btn_para{
+    font-size: 17px;
+    padding-left: 13px;
+    color: black;
+}
+
+
+
+.wishlist_div,
+.addtocart_div{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 25%;
+    width: 100%;
+    background-color: whitesmoke;
+}
+
+
+
+.result{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    height: 90%;
+    width: 100%;
+    background-color: orangered;
+}
+
+.confirm_message{
+    font-size: 15px;
+    color: black;
+}
+
+
+.buttons_div{
+    display: flex;
+    gap: 15px;
+}
+
+.yesbtn{
+    color: white;
+    background-color: rgb(14, 194, 14);
+    border: none;
+    border-radius: 50%;
+}
+
+.nobtn{
+    color: white;
+    background-color: rgb(226, 14, 14);
+     border: none;
+    border-radius: 50%;
+}
+
+
+.addtocartbtn{
+    height: 90%;
+    width: 90%;
+    font-size: 17px;
+    border: none;
+    border-radius: 25px;
+    background-color: rgb(237, 25, 25);
+}
+
+.addtocartbtn:hover{
+    background-color: rgb(243, 45, 45);
+}
+
+.wishlistbtn{
+    height: 90%;
+    width: 90%;
+    font-size: 20px;
+    border: none;
+    border-radius: 25px;
+    background-color: orange;
+}
+
+.wishlistbtn:hover{
+    background-color: rgb(246, 171, 33);
+}
+
+
+
+.wishlistbtn svg{
+    color: red;
+    fill: red;
+    font-size: 17px;
+    padding-right: 0.2rem;
+}
+
+.wishlistbtn:hover svg{
+    scale: (1.1);
+}
+
+
+.prevbtn{
+    position: absolute;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 1.5rem;
+    width: 1.5rem;
+    padding: 1.5rem;
+    font-size: 2.6rem;
+    top: 40%;
+    left: 1.5rem;
+    z-index: 7;
+    color: whitesmoke;
+    border: 1px solid whitesmoke;
+    border-radius: 50%;
+    background-color: rgba(255,255,255,0.15);
+}
+
+.prevbtn:hover{
+    background-color: rgb(242, 23, 23);
+}
+
+.nextbtn{
+    position: absolute;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 1.5rem;
+    width: 1.5rem;
+    padding: 1.5rem;
+    font-size: 2.6rem;
+    z-index: 7;
+    top: 40%;
+    right: 1.5rem;
+    color: whitesmoke;
+    border: 1px solid whitesmoke;
+    border-radius: 50%;
+    background-color: rgba(255,255,255,0.15);
+}
+
+
+.nextbtn:hover{
+    background-color: rgb(242, 23, 23);
+}

@@ -1,0 +1,73 @@
+.hero_container{
+    position: relative;
+    height: 80vh;
+    width: 100%;
+    overflow: hidden;
+}
+
+
+/* Darkness at the corners */
+/* 
+.hero_container::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    pointer-events: none;
+
+    background: radial-gradient(
+        circle at center,
+        rgba(0, 0, 0, 0) 40%,
+        rgba(0, 0, 0, 0.5) 100%
+    );
+} */
+
+
+.hero_container img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+
+
+.heading_div{
+    position: absolute;
+    height: 51vh;
+    width: 60vw;
+    top: 17%;
+    left: 13%;
+    z-index: 2;
+    padding-left: 7px;
+    border-radius: 25px;
+    overflow: hidden;
+    background: transparent;
+}
+
+.heading_div h2{
+    font-size: 3.1rem;
+    font-weight: 700;
+    margin-bottom: 0;
+    text-shadow: 0p 2p 12px rgba(0,0,0,1.3);
+}
+
+
+.heading_div p{
+   
+    margin-bottom: 2rem;
+    font-size: 1.4rem;
+}
+
+.btns_div{
+    display: flex;
+    gap: 2rem;
+}
+
+.explorebtn,
+.shopebtn{
+   font-size: 1.4rem;
+   color: white;
+   padding: 7px 17px;
+   border-radius: 25px;
+   border: none;
+   background: orange;
+}

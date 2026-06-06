@@ -1,0 +1,159 @@
+.footercontainer{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 70vh;
+    width: 100%;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+}
+
+.details_div{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 80%;
+    width: 100%;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+}
+
+.help, .socails{
+    height: 100%;
+    width: 20%;
+}
+
+
+
+.logo_div{
+    height: 100%;
+    width: 40%;
+}
+
+.logo_heading{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 20%;
+    width: 100%;
+    font-size: 20px;
+}
+
+.logo_images{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 80%;
+    width: 100%;
+}
+
+.logo_div .logo_image{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 17vh;
+    width: 13vw;
+    font-size: 40px;
+    background: rgba(255,255,255,0.15);
+}
+
+
+.socails_div,
+.help_div,
+.link_div{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: 100%;
+    width: 20%;
+}
+
+
+
+.socails_heading,
+.help_heading,
+.link_heading{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 20%;
+    width: 100%;
+    font-size: 20px;
+}
+
+
+
+
+.socails_btns,
+.help_btns,
+.btns_div{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: 80%;
+    width: 100%;
+    gap: 1.3rem;
+}
+
+
+
+.help_btns .btn,
+.btns_div .btn{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 13%;
+    width: 60%;
+    font-size: 20px;
+    border: none;
+    border-radius: 25px;
+    padding: 1.3rem 0;
+    margin-top: 0.4rem;
+    transition: all 0.3 ease;
+    background: rgba(255,255,255,0.15);
+}
+
+
+.socails_paras .socails_para{
+    display: flex;
+    align-items: center;
+    height: 13%;
+    width: 100%;
+    font-size: 20px;
+    border: none;
+    border-radius: 25px;
+    padding: 0.4rem 0.7rem;
+    margin-top: 0.4rem;
+    transition: all 0.3 ease;
+    background: rgba(255,255,255,0.15);
+}
+
+.socails_para svg{
+    font-size: 20px;
+    padding: 0 0.7rem ;
+}
+
+
+
+.help_btns .btn:hover,
+.btns_div .btn:hover{
+    transform: scale(1.1);
+}
+
+.socails_paras .socails_para:hover{
+    transform: scale(1.1);
+}
+
+.socails_para:hover svg{
+    transform: scale(1.1);
+}
+
+
+.info_div{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 20%;
+    width: 100%;
+    font-size: 20px;
+}

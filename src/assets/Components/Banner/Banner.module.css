@@ -1,0 +1,31 @@
+.bannerheading{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 51vh;
+    width: 100%;
+    background-image: url(https://images.unsplash.com/photo-1607082348824-0a96f2a4b9da);
+    background-position: center;
+    background-repeat: none;
+    background-size: cover;
+}
+
+.bannerheading .para,
+.bannerheading .heading_para{
+    font-size: 2.6rem;
+    font-weight: 700;
+    margin: 0;
+    color: white;
+    text-shadow: 0px 2px 12px rgba(0,0,0,0.7);
+}
+
+.shopbtn{
+    color: white;
+    background-color: orange;
+    font-size: 1.7rem;
+    border: none;
+    margin-top: 1.3rem;
+    padding: 0.4rem 2.4rem;
+    border-radius: 31px;
+}
